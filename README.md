@@ -18,14 +18,15 @@
 
 ```yaml
 name: Rabin Mishra
-role: DevOps & Cloud Engineer | Aspiring MLOps Engineer
+role: DevOps & Cloud Engineer | Infrastructure Security
 location: Kathmandu, Nepal 🇳🇵
 license: Nepal Engineering Council #97236
+certification: AWS Certified Solutions Architect - Associate
 
 education:
   degree: B.E. in Information Technology
   university: Cosmos College (Pokhara University)
-  cgpa: "3.90 / 4.0"
+  cgpa: "3.90 / 4.0 (Dean's List)"
   graduated: August 2025
 
 focus:
@@ -37,8 +38,8 @@ focus:
   - Zero-Trust Networking (Cloudflare Tunnels)
 
 currently_pursuing:
-  - Postgraduate studies in Cloud / Distributed Systems
-  - MLOps & AI Infrastructure
+  - Graduate studies in Cybersecurity
+  - Research on encrypted DNS (DoH / DoT) measurement
   
 ```
 
@@ -52,10 +53,9 @@ currently_pursuing:
 
 [![Email](https://img.shields.io/badge/rabin@rabinmishra.com.np-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rabin@rabinmishra.com.np)
 [![Email](https://img.shields.io/badge/info@rabinmishra.com.np-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rabinmishra.com.np)
-[![Email](https://img.shields.io/badge/mlops@rabinmishra.com.np-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mlops@rabinmishra.com.np)
 
 [![Website](https://img.shields.io/badge/rabinmishra.com.np-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://rabinmishra.com.np)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rabin-mishra-3782ba214/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/er-rabin-mishra-3782ba214/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rabin-Mishra)
 [![Credly](https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/rabin-mishra)
 
@@ -155,58 +155,56 @@ currently_pursuing:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📚 SynthBook — Intelligent Book Recommendation System</h4>
-      <p>Full-stack ML-powered book recommendation platform combining Collaborative Filtering (SVD/FunkSVD), Content-Based Filtering (TF-IDF + Cosine Similarity), and an IMDB-style weighted rating formula. Embedding Matrix approach uncovers hidden patterns between books; personalized recommendations require users to rate at least 5 books.</p>
+      <h4>🌐 Chronos-DNS — Encrypted DNS Measurement</h4>
+      <p>Independent research project and preprint. An asynchronous Python probe measures the latency, reliability and TLS certificate health of plain DNS, DNS-over-TLS and DNS-over-HTTPS across six public resolvers. Ran for two weeks on AWS EC2 and a Hugging Face Space with PostgreSQL storage, a Grafana Cloud dashboard and certificate-expiry alerting; infrastructure provisioned with Terraform and hardened with Ansible.</p>
       <p>
-        <a href="https://synthbook.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-46E3B7?style=flat-square&logo=render&logoColor=black" /></a>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/chronos-dns" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://doi.org/10.5281/zenodo.20729608" target="_blank"><img src="https://img.shields.io/badge/Preprint-DOI-1682D4?style=flat-square&logo=zenodo&logoColor=white" /></a>
       </p>
-      <p><strong>Stack:</strong> Django · Python · Scikit-learn · Surprise · NLTK · Pandas · NumPy · TF-IDF · FunkSVD · SQLite · Render</p>
+      <p><strong>Stack:</strong> Python · FastAPI · asyncio · PostgreSQL (Neon) · Prometheus · Grafana · Docker · Terraform · Ansible · GitHub Actions</p>
     </td>
     <td width="50%" valign="top">
       <h4>🛒 GrocerEase — Full-Stack Grocery eCommerce Platform</h4>
       <p>Rebuilt a vulnerable PHP/MySQL codebase into a secure Laravel 13 MVC app. Resolved SQL injection vulnerabilities, IP-spoofable cart sessions, and an unauthenticated admin panel. Implemented atomic DB transactions and integrated eSewa & Khalti payment gateways with server-side HMAC verification.</p>
       <p>
-        <a href="https://grocerease.up.railway.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-0B0D0E?style=flat-square&logo=railway&logoColor=white" /></a>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/grocerease-v2" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
-      <p><strong>Stack:</strong> Laravel 13 · PHP 8.3 · PostgreSQL (Neon) · Bootstrap 5 · eSewa API · Khalti API · Railway · GitHub Actions</p>
+      <p><strong>Stack:</strong> Laravel 13 · PHP 8.3 · PostgreSQL (Neon) · Bootstrap 5 · eSewa API · Khalti API · GitHub Actions</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚙️ CI/CD Pipeline — Jenkins + AWS EC2 (Next.js)</h4>
-      <p>Automated deployment pipeline triggered on every merge to <code>main</code>, deploying a Next.js app to a secured AWS EC2 instance via GitHub Webhooks, Nginx reverse proxy, and SSH key auth.</p>
+      <h4>🏗️ Floci — Terraform, Jenkins & Flask API on a Local AWS Emulator</h4>
+      <p>End-to-end DevOps pipeline provisioning a full AWS network stack (VPC, subnets, security groups, ALB, Route53, RDS) with modular Terraform and S3 remote state, run from a containerized Jenkins pipeline with secret-file credential injection. A Flask REST API reads its database credentials from Terraform outputs instead of hardcoding them.</p>
       <p>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/floci-terraform-infra" target="_blank"><img src="https://img.shields.io/badge/Infra-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/flask-mysql-api" target="_blank"><img src="https://img.shields.io/badge/API-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
-      <p><strong>Stack:</strong> Jenkins · AWS EC2 · GitHub Webhooks · Next.js · Nginx · Ubuntu</p>
+      <p><strong>Stack:</strong> Terraform · Jenkins · Docker · Flask · PyMySQL · AWS VPC/ALB/RDS/Route53</p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ CI/CD Pipeline — Jenkins + Azure (NestJS)</h4>
-      <p>Full pipeline-as-code (Jenkinsfile) for a NestJS app: test → build → deploy on every push, with automated email notifications on build success/failure.</p>
+      <h4>📚 SynthBook — Intelligent Book Recommendation System</h4>
+      <p>Full-stack ML-powered book recommendation platform combining Collaborative Filtering (SVD/FunkSVD), Content-Based Filtering (TF-IDF + Cosine Similarity), and an IMDB-style weighted rating formula. Supervised four-member team project in which I led the machine learning components.</p>
       <p>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://synthbook.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-46E3B7?style=flat-square&logo=render&logoColor=black" /></a>
+        <a href="https://github.com/Rabin-Mishra/SynthBook" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
-      <p><strong>Stack:</strong> Jenkins · Azure · GitHub Webhooks · NestJS · Node.js</p>
+      <p><strong>Stack:</strong> Django · Python · Scikit-learn · Surprise · NLTK · Pandas · NumPy · TF-IDF · FunkSVD · SQLite · Render</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🌐 Personal Portfolio — Full-Stack DevOps Showcase</h4>
-      <p>Production-grade portfolio at <a href="https://rabinmishra.com.np">rabinmishra.com.np</a> with multi-stage Docker setup, Nginx reverse proxy, and a full GitHub Actions CI/CD pipeline (lint → build → Vercel deploy).</p>
+      <p>Portfolio and technical blog at <a href="https://rabinmishra.com.np">rabinmishra.com.np</a> with multi-stage Docker setup, Nginx reverse proxy, and a full GitHub Actions CI/CD pipeline (lint → build → Vercel deploy).</p>
       <p>
         <a href="https://rabinmishra.com.np" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/rabin-portfolio" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
       <p><strong>Stack:</strong> Next.js 15 · TypeScript · Sanity CMS · Docker · GitHub Actions · Vercel · Cloudflare</p>
     </td>
     <td width="50%" valign="top">
       <h4>🔌 Self-Hosted Homelab via Cloudflare Tunnels</h4>
-      <p>Deployed production-grade services (WordPress, phpMyAdmin, Kibana) on Ansible-provisioned AWS EC2 instances, exposed securely via Cloudflare Tunnels with zero open inbound ports. Configured full email stack: SPF, DKIM, DMARC via Zoho Mail.</p>
-      <p>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-      </p>
+      <p>Deployed services (WordPress, phpMyAdmin, Kibana) on Ansible-provisioned AWS EC2 instances, published securely through Cloudflare Tunnels instead of open web ports. Configured full email stack: SPF, DKIM, DMARC via Zoho Mail.</p>
       <p><strong>Stack:</strong> Ansible · AWS EC2 · Cloudflare Tunnels · Nginx · WordPress</p>
     </td>
   </tr>
@@ -215,7 +213,7 @@ currently_pursuing:
       <h4>🔗 TCP/IP Socket Programming in C</h4>
       <p>Client-server applications using POSIX sockets on Linux and Winsock API on Windows — covering socket creation, binding, listening, and cross-platform error management, with detailed PDF & Markdown documentation.</p>
       <p>
-        <a href="https://github.com/Rabin-Mishra" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/Network-Programming-Codes-Using-C-" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
       <p><strong>Stack:</strong> C · POSIX Sockets · Winsock · Linux · Windows</p>
     </td>
@@ -231,7 +229,9 @@ currently_pursuing:
 
 | Badge | Certification | Issuer | Year |
 |:-----:|--------------|:------:|:----:|
+| ☁️ | **AWS Certified Solutions Architect - Associate** | Amazon Web Services | 2026 |
 | 🏛️ | **Registered Engineer** (License #97236) | Nepal Engineering Council | 2026 |
+| 🏗️ | **Terraform for Beginners** | KodeKloud | 2026 |
 | ☁️ | **AWS Cloud Practitioner Essentials** | Amazon Web Services | 2025 |
 | ☁️ | **AWS Educate: Intro to Cloud 101** | Amazon Web Services | 2025 |
 | 🐧 | **Introduction to Linux** | Linux Foundation | 2025 |
@@ -285,9 +285,9 @@ currently_pursuing:
 ### 💡 Current Focus
 
 ```
-🔭  Building production-grade DevOps infrastructure on AWS
-🌱  Deepening expertise in Kubernetes & MLOps pipelines
-📚  Pursuing postgraduate studies in Cloud / Distributed Systems
+🔭  Securing cloud infrastructure on AWS: hardening, least privilege, zero-trust access
+🌱  Measuring encrypted DNS (DoH / DoT) performance and reliability
+📚  Preparing for graduate studies in Cybersecurity
 ✍️  Writing DevOps & Cloud engineering articles at rabinmishra.com.np
 ```
 
