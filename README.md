@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Rabin%20Mishra&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20Engineer%20%7C%20Infrastructure%20Architect&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Rabin%20Mishra&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=IT%20Engineer%20%7C%20Lecturer%20%7C%20Cloud%20and%20Infrastructure%20Security&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Engineer+%F0%9F%9A%80;Infrastructure+as+Code+Practitioner+%F0%9F%94%A7;CI%2FCD+Pipeline+Architect+%E2%9A%99%EF%B8%8F;AWS+%7C+Terraform+%7C+Docker+%7C+Kubernetes;Registered+IT+Engineer+%E2%80%94+Nepal+Engineering+Council)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=Cloud+%26+Infrastructure+Security+%F0%9F%94%90;AWS+Certified+Solutions+Architect+%E2%80%93+Associate+%E2%98%81%EF%B8%8F;Author+of+Chronos-DNS+%E2%80%94+encrypted+DNS+research+%F0%9F%8C%90;Lecturer+%40+Cosmos+College+%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB;Registered+IT+Engineer+%E2%80%94+Nepal+Engineering+Council)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,7 +18,8 @@
 
 ```yaml
 name: Rabin Mishra
-role: DevOps & Cloud Engineer | Infrastructure Security
+role: IT Engineer & Lecturer | Cloud & Infrastructure Security
+current: Lecturer, Cosmos College of Management and Technology
 location: Kathmandu, Nepal 🇳🇵
 license: Nepal Engineering Council #97236
 certification: AWS Certified Solutions Architect - Associate
@@ -33,14 +34,14 @@ focus:
   - Cloud Infrastructure (AWS)
   - Infrastructure as Code (Terraform, Ansible)
   - CI/CD Pipelines (Jenkins, GitHub Actions)
-  - Containerization (Docker, Kubernetes)
+  - Containerization (Docker)
   - Monitoring & Observability (Prometheus, Grafana)
-  - Zero-Trust Networking (Cloudflare Tunnels)
+  - Outbound-only ingress (Cloudflare Tunnels)
+  - Network security (DNS, TLS, SPF/DKIM/DMARC)
 
 currently_pursuing:
   - Graduate studies in Cybersecurity
   - Research on encrypted DNS (DoH / DoT) measurement
-  
 ```
 
 <br clear="right"/>
@@ -52,7 +53,6 @@ currently_pursuing:
 <div align="center">
 
 [![Email](https://img.shields.io/badge/rabin@rabinmishra.com.np-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rabin@rabinmishra.com.np)
-[![Email](https://img.shields.io/badge/info@rabinmishra.com.np-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rabinmishra.com.np)
 
 [![Website](https://img.shields.io/badge/rabinmishra.com.np-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://rabinmishra.com.np)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/er-rabin-mishra-3782ba214/)
@@ -121,6 +121,15 @@ currently_pursuing:
   <img src="https://img.shields.io/badge/TCP%2FIP%20%7C%20DNS-0078D4?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
+#### 🔐 Security
+<p align="left">
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/TLS%20%7C%20DoH%20%7C%20DoT-2E7D32?style=for-the-badge&logo=letsencrypt&logoColor=white" />
+  <img src="https://img.shields.io/badge/SPF%20%7C%20DKIM%20%7C%20DMARC-6A1B9A?style=for-the-badge&logo=maildotru&logoColor=white" />
+  <img src="https://img.shields.io/badge/UFW%20%7C%20fail2ban%20%7C%20SSH_keys-37474F?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/RBAC-1565C0?style=for-the-badge&logo=auth0&logoColor=white" />
+</p>
+
 #### 🗄️ Databases
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -156,18 +165,19 @@ currently_pursuing:
   <tr>
     <td width="50%" valign="top">
       <h4>🌐 Chronos-DNS — Encrypted DNS Measurement</h4>
-      <p>Independent research project and preprint. An asynchronous Python probe measures the latency, reliability and TLS certificate health of plain DNS, DNS-over-TLS and DNS-over-HTTPS across six public resolvers. Ran for two weeks on AWS EC2 and a Hugging Face Space with PostgreSQL storage, a Grafana Cloud dashboard and certificate-expiry alerting; infrastructure provisioned with Terraform and hardened with Ansible.</p>
+      <p>Independent research project and preprint (version 2, December 2026). An asynchronous Python probe measured the latency, reliability and TLS certificate health of plain DNS, DNS-over-TLS and DNS-over-HTTPS across six public resolvers, collecting <strong>1.84 million measurements</strong> over a month from AWS EC2 and a Hugging Face Docker Space. It showed the hosting platform silently blocking DoT on port 853 while DoH worked. When the full data contradicted my first draft, I published a corrected version.</p>
       <p>
         <a href="https://github.com/Rabin-Mishra/chronos-dns" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
         <a href="https://doi.org/10.5281/zenodo.20729608" target="_blank"><img src="https://img.shields.io/badge/Preprint-DOI-1682D4?style=flat-square&logo=zenodo&logoColor=white" /></a>
       </p>
-      <p><strong>Stack:</strong> Python · FastAPI · asyncio · PostgreSQL (Neon) · Prometheus · Grafana · Docker · Terraform · Ansible · GitHub Actions</p>
+      <p><strong>Stack:</strong> Python · asyncio · PostgreSQL · Prometheus · Grafana · Docker · Terraform · Ansible · GitHub Actions</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🛒 GrocerEase — Full-Stack Grocery eCommerce Platform</h4>
-      <p>Rebuilt a vulnerable PHP/MySQL codebase into a secure Laravel 13 MVC app. Resolved SQL injection vulnerabilities, IP-spoofable cart sessions, and an unauthenticated admin panel. Implemented atomic DB transactions and integrated eSewa & Khalti payment gateways with server-side HMAC verification.</p>
+      <h4>🛒 GrocerEase v1 → v2 — Security Remediation</h4>
+      <p>Audited a raw PHP/MySQL store I co-built with classmates in 2023 (v1) and rebuilt it as a Laravel 13 app (v2), fixing SQL injection (OWASP A03), an unauthenticated admin panel (A01) and IP-spoofable carts. eSewa and Khalti payments verified fail-closed with HMAC; 11 security tests, each checked against deliberately broken code.</p>
       <p>
-        <a href="https://github.com/Rabin-Mishra/grocerease-v2" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/GrocerEasev1" target="_blank"><img src="https://img.shields.io/badge/v1_(2023)-555555?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://github.com/Rabin-Mishra/grocerease-v2" target="_blank"><img src="https://img.shields.io/badge/v2_(2026)-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
       <p><strong>Stack:</strong> Laravel 13 · PHP 8.3 · PostgreSQL (Neon) · Bootstrap 5 · eSewa API · Khalti API · GitHub Actions</p>
     </td>
@@ -203,9 +213,13 @@ currently_pursuing:
       <p><strong>Stack:</strong> Next.js 15 · TypeScript · Sanity CMS · Docker · GitHub Actions · Vercel · Cloudflare</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🔌 Self-Hosted Homelab via Cloudflare Tunnels</h4>
-      <p>Deployed services (WordPress, phpMyAdmin, Kibana) on Ansible-provisioned AWS EC2 instances, published securely through Cloudflare Tunnels instead of open web ports. Configured full email stack: SPF, DKIM, DMARC via Zoho Mail.</p>
-      <p><strong>Stack:</strong> Ansible · AWS EC2 · Cloudflare Tunnels · Nginx · WordPress</p>
+      <h4>🔌 Self-Hosted Infrastructure via Cloudflare Tunnels</h4>
+      <p>Production services on Ansible-provisioned AWS EC2, exposed only through outbound Cloudflare Tunnels with no inbound application ports, deployed by a Jenkins pipeline on every merge. Secured my domain's email with SPF, DKIM and DMARC, moving DMARC to enforcement after reports confirmed alignment.</p>
+      <p>
+        <a href="https://github.com/Rabin-Mishra/ci-cd-jenkins-awsec2-github-webook-nextjs" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+        <a href="https://rabinmishra.com.np/blog/building-a-professional-email-infrastructure-with-zoho-mail-and-cloudflare" target="_blank"><img src="https://img.shields.io/badge/Write--up-000000?style=flat-square&logo=About.me&logoColor=white" /></a>
+      </p>
+      <p><strong>Stack:</strong> Ansible · AWS EC2 · Cloudflare Tunnels · Jenkins · Nginx · Zoho Mail</p>
     </td>
   </tr>
   <tr>
@@ -217,7 +231,14 @@ currently_pursuing:
       </p>
       <p><strong>Stack:</strong> C · POSIX Sockets · Winsock · Linux · Windows</p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h4>🏗️ NextGen ERP — Secure ERP for a Construction-Materials Distributor</h4>
+      <p>Full ERP (inventory, sales, job costing, double-entry ledger) in daily use by a real business. Role-based access control across six roles on every page, server action and API route; bcrypt, short sessions, audit logging and a non-enumerating OTP reset. Regression tests fail the build if any authorisation check is missing (134 tests).</p>
+      <p>
+        <a href="https://github.com/Rabin-Mishra/nextgen-erp" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+      </p>
+      <p><strong>Stack:</strong> Next.js 16 · TypeScript · Prisma · PostgreSQL · GitHub Actions</p>
+    </td>
   </tr>
 </table>
 
@@ -241,7 +262,7 @@ currently_pursuing:
 | 🔐 | **Introduction to Cybersecurity** | Cisco | 2025 |
 | 📡 | **Postman API Fundamentals Expert** | Badgr | 2025 |
 
-[![View All Badges on Credly](https://img.shields.io/badge/View_All_18_Certifications_on_Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/rabin-mishra)
+[![View All Badges on Credly](https://img.shields.io/badge/View_All_Badges_on_Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/rabin-mishra)
 
 </div>
 
@@ -285,10 +306,10 @@ currently_pursuing:
 ### 💡 Current Focus
 
 ```
-🔭  Securing cloud infrastructure on AWS: hardening, least privilege, zero-trust access
+🔭  Securing cloud infrastructure on AWS: hardening, least privilege, outbound-only access
 🌱  Measuring encrypted DNS (DoH / DoT) performance and reliability
 📚  Preparing for graduate studies in Cybersecurity
-✍️  Writing DevOps & Cloud engineering articles at rabinmishra.com.np
+✍️  Writing about cloud security and infrastructure at rabinmishra.com.np
 ```
 
 </div>
